@@ -1,1 +1,0 @@
-﻿var Cofoundry = Cofoundry || {};
